@@ -1,4 +1,4 @@
-"""The Printer Finally Answers — one line, 98 characters.
+"""The Printer Finally Answers — one line, 94 characters.
 
 The office printer's comeback to the jams, the error codes and the
 thumps. Writes that single line to /output/entry.txt. Deterministic,
